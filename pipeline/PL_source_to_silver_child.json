@@ -185,6 +185,14 @@
 						"table_name": {
 							"value": "@activity('get_table_details').output.firstRow.source_table_name",
 							"type": "Expression"
+						},
+						"merge_keys": {
+							"value": "@coalesce(activity('get_table_details').output.firstRow.merge_keys,'')",
+							"type": "Expression"
+						},
+						"load_type": {
+							"value": "@activity('get_table_details').output.firstRow.load_type",
+							"type": "Expression"
 						}
 					}
 				},
